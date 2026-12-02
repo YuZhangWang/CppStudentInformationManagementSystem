@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/51StudentInformationManagementSystem` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppStudentInformationManagementSystem`](https://github.com/YuZhangWang/CppStudentInformationManagementSystem) |
-| 配套博客 | [学生信息管理系统](https://yuzhang.wang/project-cpp-student-information-management-system/) |
+| 配套博客 | [学生信息管理系统](https://yuzhang.wang/245-cpp-student-information-management-system/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ public:
 
 ## 相关文章
 
-- 博客文章：[学生信息管理系统](https://yuzhang.wang/project-cpp-student-information-management-system/)
+- 博客文章：[学生信息管理系统](https://yuzhang.wang/245-cpp-student-information-management-system/)
 - GitHub 仓库：[CppStudentInformationManagementSystem](https://github.com/YuZhangWang/CppStudentInformationManagementSystem)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
